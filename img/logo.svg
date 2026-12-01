@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="cyanBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#0077FF" />
+    </linearGradient>
+    <linearGradient id="goldArc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B88B1E" />
+      <stop offset="100%" stop-color="#F5D576" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="80" height="80" rx="14" fill="#070B14" />
+
+  
+  <path d="M24,18 H56 V36" fill="none" stroke="url(#cyanBeam)" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+
+  
+  <path d="M22,58 L40,22 L54,50" fill="none" stroke="#F8FAFC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <path d="M20,62 H31 C25,57 25,45 40,45 C55,45 55,57 49,62 H60" fill="none" stroke="url(#goldArc)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  
+  <circle cx="40" cy="36" r="5.5" fill="#070B14" stroke="#00E5FF" stroke-width="2.5" />
+  <line x1="35.5" y1="36" x2="44.5" y2="36" stroke="#D4AF37" stroke-width="2" />
+</svg>
