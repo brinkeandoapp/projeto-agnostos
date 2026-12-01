@@ -1,0 +1,308 @@
+/* cores */
+:root {
+  --bg-abissal: #070B14;
+  --bg-ardosia: #0F172A;
+  --bg-card: #162033;
+  --accent-ciano: #00E5FF;
+  --accent-ciano-hover: #00B8D4;
+  --accent-dourado: #D4AF37;
+  --texto-principal: #F8FAFC;
+  --texto-secundario: #94A3B8;
+  --borda-sutil: rgba(0, 229, 255, 0.2);
+}
+
+/* texto */
+html {
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-abissal);
+  color: var(--texto-principal);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand, .badge-agnostos {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.text-muted-custom {
+  color: var(--texto-secundario);
+}
+
+.text-gold {
+  color: var(--accent-dourado);
+}
+
+/* menu */
+.custom-navbar {
+  background-color: rgba(7, 11, 20, 0.92);
+  border-bottom: 1px solid var(--borda-sutil);
+  padding: 0.75rem 0;
+}
+
+.brand-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  color: var(--texto-principal);
+  font-size: 1.15rem;
+  letter-spacing: 0.4px;
+}
+
+.custom-navbar .nav-link {
+  color: var(--texto-secundario);
+  font-weight: 500;
+  margin: 0 0.4rem;
+  transition: color 0.25s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: var(--accent-ciano);
+}
+
+/* botoes */
+.btn-agnostos-primary {
+  background-color: var(--accent-ciano);
+  color: var(--bg-abissal);
+  font-weight: 700;
+  border: 1px solid var(--accent-ciano);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn-agnostos-primary:hover {
+  background-color: var(--accent-ciano-hover);
+  color: var(--bg-abissal);
+}
+
+.btn-agnostos-outline {
+  background-color: transparent;
+  color: var(--accent-ciano);
+  border: 1px solid var(--accent-ciano);
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-agnostos-outline:hover {
+  background-color: var(--accent-ciano);
+  color: var(--bg-abissal);
+}
+
+/* banner */
+.hero-section {
+  padding-top: 68px;
+}
+
+.carousel-img {
+  height: 82vh;
+  min-height: 480px;
+  object-fit: cover;
+  filter: brightness(0.45);
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(7, 11, 20, 0.92) 25%, rgba(7, 11, 20, 0.35) 100%);
+  z-index: 1;
+}
+
+.carousel-caption {
+  z-index: 2;
+  left: 4%;
+  right: 4%;
+  bottom: 18%;
+  width: auto;
+  max-width: 720px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+  .carousel-img {
+    height: 88vh;
+    min-height: 520px;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 2rem;
+  }
+
+  .carousel-caption {
+    left: 2.15rem;
+    right: 2.15rem;
+    bottom: 12%;
+  }
+
+  .carousel-caption .display-4 {
+    font-size: 1.7rem;
+    line-height: 1.15;
+  }
+
+  .carousel-caption .lead {
+    font-size: 0.98rem;
+  }
+}
+
+.badge-agnostos {
+  background-color: rgba(212, 175, 55, 0.15);
+  color: var(--accent-dourado);
+  border: 1px solid var(--accent-dourado);
+  letter-spacing: 1.5px;
+  padding: 0.45rem 0.75rem;
+}
+
+/* titulos de secao */
+.section-dark {
+  background-color: var(--bg-abissal);
+}
+
+.section-darker {
+  background-color: var(--bg-ardosia);
+  border-top: 1px solid var(--borda-sutil);
+  border-bottom: 1px solid var(--borda-sutil);
+}
+
+.section-subtitle {
+  display: inline-block;
+  color: var(--accent-ciano);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.intro-lead {
+  max-width: 680px;
+}
+
+/* cards */
+.card-agnostos {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda-sutil);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-agnostos:hover {
+  border-color: var(--accent-ciano);
+}
+
+.card-agnostos .card-img-top {
+  height: 190px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--borda-sutil);
+}
+
+.card-agnostos .card-title {
+  color: var(--texto-principal);
+}
+
+/* cifra */
+.sim-box {
+  background-color: var(--bg-card);
+  border: 1px dashed var(--accent-ciano);
+}
+
+.hash-output {
+  background-color: var(--bg-abissal);
+  color: var(--accent-dourado);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  word-break: break-all;
+}
+
+/* sobre */
+.about-frame {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda-sutil);
+}
+
+.mvv-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda-sutil);
+}
+
+/* contato */
+.contact-info-box,
+.contact-form-box {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda-sutil);
+}
+
+.form-control-agnostos {
+  background-color: var(--bg-abissal);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  color: var(--texto-principal);
+}
+
+.form-control-agnostos:focus {
+  background-color: var(--bg-abissal);
+  color: var(--texto-principal);
+  border-color: var(--accent-ciano);
+  box-shadow: 0 0 0 0.2rem rgba(0, 229, 255, 0.2);
+}
+
+.form-control-agnostos::placeholder {
+  color: #64748B;
+}
+
+.form-control-agnostos.is-valid,
+.form-select.form-control-agnostos.is-valid {
+  border-color: var(--accent-ciano);
+}
+
+.form-control-agnostos.is-invalid,
+.form-select.form-control-agnostos.is-invalid {
+  border-color: var(--accent-dourado);
+}
+
+.invalid-feedback {
+  color: #F5D576;
+}
+
+.alert-agnostos-ok,
+.alert-agnostos-erro {
+  color: var(--texto-principal);
+  background-color: var(--bg-abissal);
+}
+
+.alert-agnostos-ok {
+  border: 1px solid var(--accent-ciano);
+}
+
+.alert-agnostos-erro {
+  border: 1px solid var(--accent-dourado);
+}
+
+/* modal */
+.modal-agnostos {
+  background-color: var(--bg-card);
+  color: var(--texto-principal);
+  border: 1px solid var(--accent-ciano);
+}
+
+/* rodape */
+.footer-agnostos {
+  background-color: #04070D;
+  border-top: 1px solid var(--borda-sutil);
+}
+
+.footer-link {
+  color: var(--texto-secundario);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--accent-ciano);
+}
